@@ -118,6 +118,3 @@ The Glossary of CRM Terminology provides definitions and explanations of key ter
 - **Training Tool:** Supports training initiatives by clarifying terminology and concepts related to CRM functionality.
 
 ---
-
-# *My Contact*
-[anandh.vsm@gmail.com](mailto:anandh.vsm@gmail.com)
