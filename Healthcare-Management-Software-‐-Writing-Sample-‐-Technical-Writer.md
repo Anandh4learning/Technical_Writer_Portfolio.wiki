@@ -25,6 +25,7 @@ Telemedicine integration enhances patient care by enabling remote consultations 
 - **Convenience:** Reduces travel time and enhances patient convenience for routine follow-ups and consultations.
 - **Efficiency:** Streamlines workflow by reducing wait times and optimizing provider schedules.
 
+
 #### 2. Drug Interaction Checker
 
 **Overview:**
@@ -61,9 +62,9 @@ The Drug Interaction Checker feature within the healthcare management software h
 **Conclusion:**
 The Drug Interaction Checker enhances patient care by proactively identifying and managing potential drug interactions, supporting healthcare providers in delivering safe and effective treatment regimens.
 
+
 ### Task Topics
 ***
-
 #### 3. Setting Up Automated Appointment Reminders
 
 **Objective:**
@@ -119,5 +120,3 @@ The Glossary of Healthcare Terminology provides definitions and explanations of 
 - **Compliance:** Helps maintain compliance with industry standards and regulations related to healthcare terminology and patient information management.
 
 ---
-# *My Contact*
-[anandh.vsm@gmail.com](mailto:anandh.vsm@gmail.com)
