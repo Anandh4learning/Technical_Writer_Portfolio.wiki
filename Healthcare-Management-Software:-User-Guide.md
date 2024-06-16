@@ -1,8 +1,6 @@
->Disclaimer: This is example software documentation and help content on GitHub Wiki for Anandha's technical writing portfolio. This is for example purposes only. Content in this guide may be incorrect or outdated.
+>***Disclaimer: This is example software documentation and help content on GitHub Wiki for Anandha's technical writing portfolio. This is for example purposes only. Content in this guide may be incorrect or outdated.***
 
 *Read Time: 5-10 minutes*
-
-# *Healthcare Management Software - Concept, Task, and Reference Topic Samples*
 
 ## Table of Contents
 1. [What is Telemedicine Integration?](#1-what-is-telemedicine-integration)
