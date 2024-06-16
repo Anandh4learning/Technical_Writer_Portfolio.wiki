@@ -1,16 +1,20 @@
+>Disclaimer: This is example software documentation and help content on GitHub Wiki for Anandha's technical writing portfolio. This is for example purposes only. Content in this guide may be incorrect or outdated.
+
+*Read Time: 5-10 minutes*
+
 # *Project Management Dashboard - Concept, Task, and Reference Topic Samples*
 
 ## Table of Contents
-1. [Project Management Dashboard](#1-project-management-dashboard)
-2. [Customer Relationship Management (CRM) System](#2-customer-relationship-management-crm-system)
-3. [Configuring Email Campaign Automation](#3-configuring-email-campaign-automation)
-4. [Generating Sales Performance Reports](#4-generating-sales-performance-reports)
+1. [What is Project Management Dashboard?](#1-what-is-project-management-dashboard)
+2. [What is Customer Relationship Management (CRM) System?](#2-what-is-customer-relationship-management-crm-system)
+3. [How to Configure Email Campaign Automation?](#3-how-to-configure-email-campaign-automation)
+4. [How to Generate Sales Performance Reports?](#4-how-to-generate-sales-performance-reports)
 5. [Glossary of CRM Terminology](#5-glossary-of-crm-terminology)
 
 ### Concept Topics
 ***
 
-#### 1. Project Management Dashboard
+#### 1. What is Project Management Dashboard?
 
 **Overview:**
 The Project Management Dashboard is a centralized platform that enables project managers and teams to track, monitor, and manage various aspects of project development and execution.
@@ -35,7 +39,7 @@ The Project Management Dashboard is a centralized platform that enables project 
 - **Improved Efficiency:** Streamlines project management processes and reduces administrative overhead.
 - **Decision Support:** Enables informed decision-making based on accurate project data and metrics.
 
-#### 2. Customer Relationship Management (CRM) System
+#### 2. What is Customer Relationship Management (CRM) System?
 
 **Overview:**
 The CRM System is a software solution that helps businesses manage interactions with current and potential customers, streamline sales processes, and improve customer service.
@@ -63,7 +67,7 @@ The CRM System is a software solution that helps businesses manage interactions 
 ### Task Topics
 ***
 
-#### 3. Configuring Email Campaign Automation
+#### 3. How to Configure Email Campaign Automation?
 
 **Objective:**
 Configure automated email campaigns to engage customers and prospects effectively.
@@ -80,7 +84,7 @@ Configure automated email campaigns to engage customers and prospects effectivel
 - **Efficiency:** Automates repetitive tasks and improves campaign management workflow.
 - **Analytics:** Tracks email engagement metrics (e.g., open rates, click-through rates) for performance evaluation.
 
-#### 4. Generating Sales Performance Reports
+#### 4. How to Generate Sales Performance Reports?
 
 **Objective:**
 Generate sales performance reports to analyze sales trends, track goals, and measure team productivity.
@@ -118,3 +122,4 @@ The Glossary of CRM Terminology provides definitions and explanations of key ter
 - **Training Tool:** Supports training initiatives by clarifying terminology and concepts related to CRM functionality.
 
 ---
+>Disclaimer: This is example software documentation and help content on GitHub Wiki for Anandha's technical writing portfolio. This is for example purposes only. Content in this guide may be incorrect or outdated.
