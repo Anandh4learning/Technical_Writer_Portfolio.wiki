@@ -72,6 +72,14 @@ The Drug Interaction Checker enhances patient care by proactively identifying an
 **Objective:**
 Configure automated appointment reminders to reduce no-show rates and improve appointment adherence.
 
+**Prerequisites:**
+
+Before setting up automated appointment reminders, ensure you have completed the following steps:
+
+1. **Access to Software Dashboard**: You should have administrative access to the software dashboard where the settings can be configured.
+2. **Familiarity with Settings Section**: Understand how to navigate to the Settings section within the software dashboard.
+3. **Understanding of Message Templates**: Familiarize yourself with the format and customization options available for message templates (SMS or email).
+
 **Steps:**
 1. **Access Settings:** Navigate to the Settings section of the software dashboard.
 2. **Appointment Reminders:** Locate the Appointment Reminders feature and click on "Configure."
@@ -88,6 +96,14 @@ Configure automated appointment reminders to reduce no-show rates and improve ap
 
 **Objective:**
 Generate financial reports to analyze revenue trends and financial performance within the healthcare management software.
+
+**Prerequisites:**
+
+Before generating financial reports for revenue analysis, ensure you have completed the following preparations:
+
+1. **Access to Healthcare Management Software**: You should have access to the healthcare management software with appropriate permissions to generate reports.
+2. **Understanding of Financial Metrics**: Familiarize yourself with the financial metrics and terms used in the reports (e.g., revenue by service type, accounts receivable aging).
+3. **Knowledge of Report Export Options**: Understand how to export reports in preferred formats (e.g., PDF, Excel) for further analysis or distribution.
 
 **Steps:**
 1. **Navigate to Reports:** Access the Reports section from the main dashboard menu.
