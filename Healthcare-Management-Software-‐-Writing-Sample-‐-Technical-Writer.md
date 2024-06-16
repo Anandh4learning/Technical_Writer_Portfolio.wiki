@@ -1,16 +1,20 @@
+>Disclaimer: This is example software documentation and help content on GitHub Wiki for Anandha's technical writing portfolio. This is for example purposes only. Content in this guide may be incorrect or outdated.
+
+*Read Time: 5-10 minutes*
+
 # *Healthcare Management Software - Concept, Task, and Reference Topic Samples*
 
 ## Table of Contents
-1. [Telemedicine Integration](#1-telemedicine-integration)
-2. [Drug Interaction Checker](#2-drug-interaction-checker)
-3. [Setting Up Automated Appointment Reminders](#3-setting-up-automated-appointment-reminders)
-4. [Generating Financial Reports for Revenue Analysis](#4-generating-financial-reports-for-revenue-analysis)
+1. [What is Telemedicine Integration?](#1-what-is-telemedicine-integration)
+2. [What is Drug Interaction Checker?](#2-what-is-drug-interaction-checker)
+3. [How to Set Up Automated Appointment Reminders?](#3-how-to-set-up-automated-appointment-reminders)
+4. [How to Generate Financial Reports for Revenue Analysis?](#4-how-to-generate-financial-reports-for-revenue-analysis)
 5. [Glossary of Healthcare Terminology](#5-glossary-of-healthcare-terminology)
 
 ### Concept Topics
 ***
 
-#### 1. Telemedicine Integration
+#### 1. What is Telemedicine Integration?
 
 **Overview:**
 Telemedicine integration enhances patient care by enabling remote consultations and virtual visits between healthcare providers and patients.
@@ -26,7 +30,7 @@ Telemedicine integration enhances patient care by enabling remote consultations 
 - **Efficiency:** Streamlines workflow by reducing wait times and optimizing provider schedules.
 
 
-#### 2. Drug Interaction Checker
+#### 2. What is Drug Interaction Checker?
 
 **Overview:**
 The Drug Interaction Checker feature within the healthcare management software helps healthcare providers assess potential drug interactions to ensure patient safety and optimize treatment plans.
@@ -65,7 +69,7 @@ The Drug Interaction Checker enhances patient care by proactively identifying an
 
 ### Task Topics
 ***
-#### 3. Setting Up Automated Appointment Reminders
+#### 3. How to Set Up Automated Appointment Reminders?
 
 **Objective:**
 Configure automated appointment reminders to reduce no-show rates and improve appointment adherence.
@@ -82,7 +86,7 @@ Configure automated appointment reminders to reduce no-show rates and improve ap
 - **Operational Efficiency:** Reduces administrative workload by automating reminder notifications.
 - **Improved Appointment Adherence:** Increases patient attendance rates and optimizes healthcare provider schedules.
 
-#### 4. Generating Financial Reports for Revenue Analysis
+#### 4. How to Generate Financial Reports for Revenue Analysis?
 
 **Objective:**
 Generate financial reports to analyze revenue trends and financial performance within the healthcare management software.
@@ -120,3 +124,4 @@ The Glossary of Healthcare Terminology provides definitions and explanations of 
 - **Compliance:** Helps maintain compliance with industry standards and regulations related to healthcare terminology and patient information management.
 
 ---
+>Disclaimer: This is example software documentation and help content on GitHub Wiki for Anandha's technical writing portfolio. This is for example purposes only. Content in this guide may be incorrect or outdated.
