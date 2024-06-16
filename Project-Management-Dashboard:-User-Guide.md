@@ -2,8 +2,6 @@
 
 *Read Time: 5-10 minutes*
 
-# *Project Management Dashboard - Concept, Task, and Reference Topic Samples*
-
 ## Table of Contents
 1. [What is Project Management Dashboard?](#1-what-is-project-management-dashboard)
 2. [What is Customer Relationship Management (CRM) System?](#2-what-is-customer-relationship-management-crm-system)
