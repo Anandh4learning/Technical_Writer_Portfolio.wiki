@@ -70,6 +70,15 @@ The CRM System is a software solution that helps businesses manage interactions 
 **Objective:**
 Configure automated email campaigns to engage customers and prospects effectively.
 
+**Prerequisites:**
+
+Before configuring email campaign automation, ensure you have completed the following preparations:
+
+1. **Access to CRM System:** You should have access to the CRM system with permissions to manage campaigns.
+2. **Understanding of Target Audience:** Familiarize yourself with the criteria used to define target audiences (e.g., demographics, purchase history).
+3. **Knowledge of Email Design:** Understand how to customize email content, including graphics, text, and call-to-action buttons.
+4. **Familiarity with Automation Rules:** Know how to set automation rules for scheduling and triggering email campaigns based on customer actions.
+
 **Steps:**
 1. **Access Campaign Tools:** Navigate to the Campaign Management section of the CRM System.
 2. **Create New Campaign:** Click on "New Campaign" and select "Email Campaign."
@@ -86,6 +95,15 @@ Configure automated email campaigns to engage customers and prospects effectivel
 
 **Objective:**
 Generate sales performance reports to analyze sales trends, track goals, and measure team productivity.
+
+**Prerequisites:**
+
+Before generating sales performance reports, ensure you have completed the following preparations:
+
+1. **Access to CRM System:** You should have access to the CRM system with permissions to generate reports.
+2. **Familiarity with Reporting Section:** Understand how to navigate to the Reporting section within the CRM System.
+3. **Understanding of Sales Metrics:** Familiarize yourself with the sales metrics used in the reports (e.g., sales pipeline, revenue by product, sales team performance).
+4. **Knowledge of Report Export Options:** Understand how to export reports in preferred formats (e.g., PDF, Excel) for distribution and further analysis.
 
 **Steps:**
 1. **Navigate to Reports:** Access the Reporting section within the CRM System.
