@@ -13,8 +13,12 @@ Before you begin, ensure you have:
    - Open your web browser and navigate to [GitHub](https://github.com/).
    - Sign in to your GitHub account.
 
+![Alt text](https://github.com/Anandh4learning/Technical_Writer_Portfolio/blob/main/Signin%20Page%20-%20Github.JPG)
+
 2. **Create a New Repository**
    - Click on the **+** (plus) sign icon in the upper right corner of any page, and then click **New repository**.
+
+![Alt text](https://github.com/Anandh4learning/Technical_Writer_Portfolio/blob/main/repo-create-global-nav-update.png)
    
 3. **Fill out the Repository Information**
    - Enter a **Repository name**: Choose a descriptive name for your repository.
