@@ -1,3 +1,5 @@
+>***Disclaimer: This is example software documentation and help content on GitHub Wiki for Anandha's technical writing portfolio. This is for example purposes only. Content in this guide may be incorrect or outdated.***
+
 ## Release Notes - Version 1.0.0
 
 ### Overview
