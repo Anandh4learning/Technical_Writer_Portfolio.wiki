@@ -2,7 +2,7 @@
 
 *Hey,*
 
-*I am passionate about technical communication and specialize in creating clear, concise, and user-friendly documentation. With **13+ years** of experience in the field, I have worked on diverse projects ranging from software manuals to API documentation, ensuring that complex information is presented in an accessible manner.*
+*I am passionate about technical communication and specialize in creating clear, concise, and user-friendly documentation. With **8 years** of experience in the field, I have worked on diverse projects ranging from software manuals to API documentation, ensuring that complex information is presented in an accessible manner.*
 
 ### Portfolio Highlights
 
