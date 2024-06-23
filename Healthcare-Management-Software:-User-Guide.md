@@ -76,16 +76,16 @@ Configure automated appointment reminders to reduce no-show rates and improve ap
 
 Before setting up automated appointment reminders, ensure you have completed the following steps:
 
-1. **Access to Software Dashboard**: You should have administrative access to the software dashboard where the settings can be configured.
-2. **Familiarity with Settings Section**: Understand how to navigate to the Settings section within the software dashboard.
-3. **Understanding of Message Templates**: Familiarize yourself with the format and customization options available for message templates (SMS or email).
+1. You must have administrative access to the software dashboard where the settings can be configured.
+2. Understand how to navigate to the Settings section within the software dashboard.
+3. Familiarize yourself with the format and customization options available for message templates (SMS or email).
 
 **Steps:**
-1. **Access Settings:** Navigate to the Settings section of the software dashboard.
-2. **Appointment Reminders:** Locate the Appointment Reminders feature and click on "Configure."
-3. **Customize Settings:** Set the time intervals for reminder notifications (e.g., 24 hours before, 1 hour before).
-4. **Message Templates:** Customize message templates for SMS or email reminders, including appointment details and instructions.
-5. **Save Changes:** Click "Save" to apply the configured settings and activate automated appointment reminders.
+1. Navigate to the Settings section of the software dashboard.
+2. Locate the Appointment Reminders feature and click on "Configure."
+3. Set the time intervals for reminder notifications (e.g., 24 hours before, 1 hour before).
+4. Customize message templates for SMS or email reminders, including appointment details and instructions.
+5. Click "Save" to apply the configured settings and activate automated appointment reminders.
 
 **Benefits:**
 - **Patient Engagement:** Promotes patient engagement by reminding them of upcoming appointments.
@@ -101,16 +101,16 @@ Generate financial reports to analyze revenue trends and financial performance w
 
 Before generating financial reports for revenue analysis, ensure you have completed the following preparations:
 
-1. **Access to Healthcare Management Software**: You should have access to the healthcare management software with appropriate permissions to generate reports.
-2. **Understanding of Financial Metrics**: Familiarize yourself with the financial metrics and terms used in the reports (e.g., revenue by service type, accounts receivable aging).
-3. **Knowledge of Report Export Options**: Understand how to export reports in preferred formats (e.g., PDF, Excel) for further analysis or distribution.
+1. You must have access to the healthcare management software with appropriate permissions to generate reports.
+2. Familiarize yourself with the financial metrics and terms used in the reports (e.g., revenue by service type, accounts receivable aging).
+3. Understand how to export reports in preferred formats (e.g., PDF, Excel) for further analysis or distribution.
 
 **Steps:**
-1. **Navigate to Reports:** Access the Reports section from the main dashboard menu.
-2. **Select Financial Reports:** Choose the option for Financial Reports or Revenue Analysis.
-3. **Specify Criteria:** Select the date range and financial metrics to include in the report (e.g., revenue by service type, accounts receivable aging).
-4. **Generate Report:** Click on "Generate Report" to compile and display the financial data.
-5. **Export Options:** Review the report on-screen and export it in preferred formats (e.g., PDF, Excel) for further analysis or distribution.
+1. Access the Reports section from the main dashboard menu.
+2. Choose the option for Financial Reports or Revenue Analysis.
+3. Select the date range and financial metrics to include in the report (e.g., revenue by service type, accounts receivable aging).
+4. Click on "Generate Report" to compile and display the financial data.
+5. Review the report on-screen and export it in preferred formats (e.g., PDF, Excel) for further analysis or distribution.
 
 **Benefits:**
 - **Data-Driven Decisions:** Provides insights into financial performance and revenue streams.
