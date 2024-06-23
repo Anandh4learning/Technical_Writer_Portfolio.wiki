@@ -74,17 +74,17 @@ Configure automated email campaigns to engage customers and prospects effectivel
 
 Before configuring email campaign automation, ensure you have completed the following preparations:
 
-1. **Access to CRM System:** You should have access to the CRM system with permissions to manage campaigns.
-2. **Understanding of Target Audience:** Familiarize yourself with the criteria used to define target audiences (e.g., demographics, purchase history).
-3. **Knowledge of Email Design:** Understand how to customize email content, including graphics, text, and call-to-action buttons.
-4. **Familiarity with Automation Rules:** Know how to set automation rules for scheduling and triggering email campaigns based on customer actions.
+1. You must have access to the CRM system with permissions to manage campaigns.
+2. Familiarize yourself with the criteria used to define target audiences (e.g., demographics, purchase history).
+3. Understand how to customize email content, including graphics, text, and call-to-action buttons.
+4. Know how to set automation rules for scheduling and triggering email campaigns based on customer actions.
 
 **Steps:**
-1. **Access Campaign Tools:** Navigate to the Campaign Management section of the CRM System.
-2. **Create New Campaign:** Click on "New Campaign" and select "Email Campaign."
-3. **Define Audience:** Specify target audience criteria (e.g., demographics, purchase history).
-4. **Design Email Template:** Customize email content, including graphics, text, and call-to-action buttons.
-5. **Schedule Delivery:** Set the campaign launch date and time, and configure automation rules (e.g., trigger based on customer actions).
+1. Navigate to the Campaign Management section of the CRM System.
+2. Click on "New Campaign" and select "Email Campaign."
+3. Specify target audience criteria (e.g., demographics, purchase history).
+4. Customize email content, including graphics, text, and call-to-action buttons.
+5. Set the campaign launch date and time, and configure automation rules (e.g., trigger based on customer actions).
 
 **Benefits:**
 - **Personalization:** Delivers tailored content based on customer preferences and behavior.
@@ -100,17 +100,17 @@ Generate sales performance reports to analyze sales trends, track goals, and mea
 
 Before generating sales performance reports, ensure you have completed the following preparations:
 
-1. **Access to CRM System:** You should have access to the CRM system with permissions to generate reports.
-2. **Familiarity with Reporting Section:** Understand how to navigate to the Reporting section within the CRM System.
-3. **Understanding of Sales Metrics:** Familiarize yourself with the sales metrics used in the reports (e.g., sales pipeline, revenue by product, sales team performance).
-4. **Knowledge of Report Export Options:** Understand how to export reports in preferred formats (e.g., PDF, Excel) for distribution and further analysis.
+1. You must have access to the CRM system with permissions to generate reports.
+2. Understand how to navigate to the Reporting section within the CRM System.
+3. Familiarize yourself with the sales metrics used in the reports (e.g., sales pipeline, revenue by product, sales team performance).
+4. Understand how to export reports in preferred formats (e.g., PDF, Excel) for distribution and further analysis.
 
 **Steps:**
-1. **Navigate to Reports:** Access the Reporting section within the CRM System.
-2. **Select Sales Reports:** Choose from predefined report templates such as Sales Pipeline, Revenue by Product, or Sales Team Performance.
-3. **Set Parameters:** Specify date ranges, sales territories, or product categories for the report.
-4. **Generate Report:** Click on "Generate Report" to compile data and visualize sales metrics.
-5. **Export and Share:** Export the report in preferred formats (e.g., PDF, Excel) for distribution and further analysis.
+1. Access the Reporting section within the CRM System.
+2. Choose from predefined report templates such as Sales Pipeline, Revenue by Product, or Sales Team Performance.
+3. Specify date ranges, sales territories, or product categories for the report.
+4. Click on "Generate Report" to compile data and visualize sales metrics.
+5. Export the report in preferred formats (e.g., PDF, Excel) for distribution and further analysis.
 
 **Benefits:**
 - **Data-driven Insights:** Provides actionable insights into sales performance and market trends.
